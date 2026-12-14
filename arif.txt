@@ -1,0 +1,4 @@
+father's name = Barkatullah ansari
+mother's name = Zahida begum
+son name = Arif ansari
+daughter name = Tabassum parveen
